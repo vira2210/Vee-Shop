@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Vee\'s Shop</string>
+    <string name="store_slogan_default">Bright Choice for Daily Needs</string>
+    <string name="store_address_default">Jl. Melati No. 12, Jakarta</string>
+    <string name="cd_store_logo">Logo Vee\'s Shop</string>
+    <string name="cd_scan_barcode">Scan Barcode Kamera</string>
+    <string name="cd_barcode_list">Simulasi Scan Barcode</string>
+    <string name="cd_public_catalog">Lihat Katalog Publik</string>
+    <string name="cd_logout">Logout Akun</string>
+    <string name="cd_sync_status">Status Sinkronisasi</string>
+    <string name="cd_close">Tutup</string>
+    <string name="cd_delete">Hapus</string>
+    <string name="cd_edit">Edit</string>
+    <string name="cd_share">Bagikan</string>
+    <string name="cd_print">Cetak</string>
+    <string name="cd_cart">Keranjang Belanja</string>
+    <string name="cd_flashlight">Senter Kamera</string>
+    <string name="cd_switch_camera">Ganti Kamera</string>
+</resources>
